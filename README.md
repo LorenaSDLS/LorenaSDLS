@@ -4,7 +4,7 @@
 
 🏗️ Currently learning Software Architecture.<br>
 🧩 Interested in collaborating on projects that use technology to create a positive impact on people.<br>
-🗿 Fun fact: Fun fact: Always curious, always learning.<br>
+🗿 Fun fact: Always curious, always learning.<br>
 🔐 Exploring Cybersecurity for fun.<br>
 
 
