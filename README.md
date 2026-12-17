@@ -2,10 +2,10 @@
 
 <h2 aling="left"> ⚡️ A little about me  </h2>
 
-🏗️ Currently learning TDA (Topological Data Analysis).<br>
+🏗️ Currently learning Software Architecture.<br>
 🧩 Interested in collaborating on projects that use technology to create a positive impact on people.<br>
-🗿 Fun fact: Big fan of the essentials—programming and language fundamentals.<br>
-🦉 Learning Prolog for fun.<br>
+🗿 Fun fact: Fun fact: Always curious, always learning.<br>
+🔐 Exploring Cybersecurity for fun.<br>
 
 
 <h2 align="left"> ⚙️ &nbsp;GitHub Analytics </h2>
